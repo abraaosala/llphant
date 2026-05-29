@@ -1,0 +1,6 @@
+vendor/
+.env
+.phpunit.result.cache
+storage/framework/views/*.php
+.DS_Store
+Thumbs.db
